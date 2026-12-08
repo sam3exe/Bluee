@@ -1,2 +1,79 @@
 
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap');
+
 @import "tailwindcss";
+
+/* ========================================
+   BLUEE DESIGN SYSTEM
+======================================== */
+
+@theme {
+  /* PRIMARY BRAND — BLUE */
+  --color-primary: #168FE0;
+  --color-primary-dark: #0755A8;
+  --color-primary-light: #73D0FF;
+
+  /* BLUE SUPPORTING PALETTE */
+  --color-bluee-ice: #DDF5FF;
+  --color-bluee-white: #FFFFFF;
+  --color-bluee-text: #12304A;
+  --color-bluee-muted: #64748B;
+
+  /* ORANGE */
+  --color-orange: #F59E0B;
+  --color-orange-dark: #C46A08;
+  --color-orange-light: #FDE7BD;
+
+  /* GREEN */
+  --color-green: #22A06B;
+  --color-green-dark: #16734D;
+  --color-green-light: #D1FAE5;
+
+  /* YELLOW */
+  --color-yellow: #FACC15;
+  --color-yellow-dark: #A16207;
+  --color-yellow-light: #FEF9C3;
+
+  /* RED */
+  --color-red: #EF4444;
+  --color-red-dark: #B91C1C;
+  --color-red-light: #FEE2E2;
+
+  /* PURPLE */
+  --color-purple: #8B5CF6;
+  --color-purple-dark: #6D28D9;
+  --color-purple-light: #EDE9FE;
+
+  /* NEUTRAL COLOURS */
+  --color-surface: #FFFFFF;
+  --color-background: #F8FAFC;
+  --color-border: #E2E8F0;
+  --color-heading: #12304A;
+  --color-body: #334155;
+  --color-subtle: #94A3B8;
+
+  /* TYPOGRAPHY */
+  --font-heading: "Nunito", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+/* ========================================
+   GLOBAL STYLES
+======================================== */
+
+/*body {
+  font-family: var(--font-body);
+  background-color: var(--color-background);
+  color: var(--color-body);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  color: var(--color-heading);
+}
+*/

@@ -40,7 +40,7 @@ export default function Bluee({ size = "md", className = "" }) {
       ease: "sine.inOut",
     });
 
-    // Natural blinking
+    // blinking
     const blink = gsap.timeline({
       repeat: -1,
       repeatDelay: 3,

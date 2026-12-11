@@ -3,7 +3,7 @@ import { useRef, useId } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 
-export default function Bluee({ size = "md", className = "" }) {
+export default function Bluee({ size = "md", className = "",ref,onMouseEnter,onMouseLeave}) {
   const container = useRef(null);
   const gradientId = `bluee-gradient-${useId().replace(/:/g, "")}`;
   const highlightId = `bluee-highlight-${useId().replace(/:/g, "")}`;
@@ -67,6 +67,9 @@ export default function Bluee({ size = "md", className = "" }) {
       className={`${sizes[size] || sizes.md} aspect-square mx-auto ${className}`}
     >
       <svg
+        ref={ref}
+        onMouseEnter={onMouseEnter}
+        onMouseLeave={onMouseLeave}
         viewBox="0 0 500 500"
         xmlns="http://www.w3.org/2000/svg"
         className="w-full h-full overflow-visible"

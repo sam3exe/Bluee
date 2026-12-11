@@ -4,9 +4,13 @@ import playIcon from '../../assets/play-svgrepo-com.svg'
 
 const NAME_REGEX = /^[A-Za-z\s'-]+$/
 
-export default function LearnerName({onSubject}){
-    const [name, setName] = useState("")
+export default function LearnerName({handleName}){
     const [error, setError] = useState("")
+
+    const [name, setName] = useState(() => {
+        return localStorage.getItem("LearnerName") || ""
+    }
+    )
     
 
     function handleSubmit(event){
@@ -27,11 +31,8 @@ export default function LearnerName({onSubject}){
         }
         
         setError("")
-        setName("")
-        onSubject(trimmed)
-        
-
-
+        localStorage.setItem("LearnerName", trimmed)
+        handleName(trimmed)
     }
     
         return(
@@ -43,35 +44,32 @@ export default function LearnerName({onSubject}){
                     type="text"
                     value={name}
                     onChange={(event) => setName(event.target.value)}
-                    className='border rounded-full text-center' 
+                    className='border rounded-full text-center hover:bg-primary hover:scale-103 transition' 
                     placeholder='e.g Thabo'
                     
                     />
 
-                <button
+              <button
                 type="submit"
                 className="
                 pl-2
-                pt-1
+                mt-2
                 rounded-full
                 hover:bg-neutral-100 
+                bg-red
+                ml-1
 
                 ">
                     <img 
                     src={playIcon}
                     alt="" 
-                    className="w-7 h-7 pr-1"
+                    className="w-7 h-6  pr-1"
                     />
 
-                </button>
+             </button>
                 </form>
 
                 {error && <p className='pt-2 text-red-dark'>{error}</p>}
            </div> 
-
-
-            
-
-
         )
     }

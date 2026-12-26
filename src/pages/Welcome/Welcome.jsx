@@ -8,28 +8,33 @@ import GradeSelector from "./GradeSelector";
 export default function Welcome(){
 
     const [stage, setStage] = useState("Welcome")
-    const [savedName, setSavedname] = useState("")
-    const [selectedSubject, setSelectedSubject] = useState(() =>{
-        return localStorage.getItem("subject") || ""})
-    const [selectedGrade, setSelectedGrade] = useState(()=> {
-        return localStorage.getItem("grade") || ""})
+    const [savedName, setSavedName] = useState("")
+    const [subject, setSubject] = useState("")
+    const [grade, setGrade] = useState(null)
 
     
     function handleName(name){
-        setSavedname( name)
+        setSavedName( name)
         setStage("subject")
     }
     
     function handleSubject(subject){
-        setSelectedSubject(subject)
+        setSubject(subject)
         setStage("grade")
-        localStorage.setItem("subject", subject)
     }
 
     function handleGrade(grade){
-        setSelectedGrade(grade)
+        setGrade(grade)
         setStage("home")
-        localStorage.setItem("grade", grade)
+
+        const registration = {
+            name: savedName,
+            subject: subject,
+            grade: grade
+        }
+
+        console.log(registration)
+
     }
 
     return(

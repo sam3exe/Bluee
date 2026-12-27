@@ -1,16 +1,80 @@
-# React + Vite
+# Bluee 💙
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**An interactive, personalised learning platform for South African Mathematics and Physical Sciences learners.**
 
-Currently, two official plugins are available:
+Bluee is built around a simple idea: learning should be driven by the learner, not just the lesson.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+I want learners to explore concepts, manipulate inputs, experiment with different scenarios and see how changing one thing affects another. Rather than passively consuming information or memorising procedures, learners should have the freedom to discover, question and build their own understanding.
 
-## React Compiler
+The vision is to create a more engaging, adaptive and student-centred learning experience that recognises every learner's journey is different.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+| Layer | Technology |
+|---|---|
+| Frontend | React, TypeScript |
+| Styling | Tailwind CSS |
+| Animation | GSAP |
+| Backend | Python, FastAPI |
+| Database | PostgreSQL |
+| ORM | SQLAlchemy |
+| Migrations | Alembic |
+| Testing | pytest |
+| Frontend tooling | Vite |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Current Development
+
+Bluee is actively under development.
+
+Current focus:
+- Learner registration and validation.
+- Frontend-to-backend communication.
+- Database integration and persistence.
+- Establishing a reliable foundation for future learning and assessment features.
+
+## Getting Started
+
+### Requirements
+- Node.js and npm
+- Python 3.12+
+- PostgreSQL
+
+### Frontend
+
+```powershell
+npm install
+npm run dev
+```
+
+### Backend
+
+Activate the project's Python virtual environment:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+Start the API:
+
+```powershell
+cd backend
+uvicorn app.main:app --reload
+```
+
+API documentation:
+
+http://127.0.0.1:8000/docs
+
+### Environment Configuration
+
+Create `backend/.env` and configure your PostgreSQL connection:
+
+```env
+DATABASE_URL=postgresql+psycopg://postgres:YOUR_PASSWORD@localhost:5432/bluee
+```
+
+Make sure the `bluee` PostgreSQL database exists before starting the backend.
+
+---
+
+*Built incrementally, one feature at a time.*
